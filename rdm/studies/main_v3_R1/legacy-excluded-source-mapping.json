@@ -1,0 +1,58 @@
+{
+  "scope": "Excluded native MAT source identities compared with legacy CSV trajectories",
+  "matching_tolerance_abs": 1e-07,
+  "excluded_sources": 5,
+  "unique_curve_matches": 3,
+  "records": [
+    {
+      "source_id": "ced026a76a7a5be6a84a66ef",
+      "raw_sha256": "ced026a76a7a5be6a84a66eff34a9af5c585be5c54df5ffccbe0fed9a4a533b8",
+      "reason": "ValueError: No sufficiently resolved observed unloading interval",
+      "mu": 0.2,
+      "reported_peak_indentation": 100.0,
+      "matching_legacy_rows_zero_based": [],
+      "match_status": "no_curve_match"
+    },
+    {
+      "source_id": "b0a830bc7d7a06382d6b307f",
+      "raw_sha256": "b0a830bc7d7a06382d6b307f74d51a6d7311371c7b2f5e8c90f5622917162639",
+      "reason": "ValueError: No sufficiently resolved observed unloading interval",
+      "mu": 0.42601643577598514,
+      "reported_peak_indentation": 49.10168126727387,
+      "matching_legacy_rows_zero_based": [
+        3766
+      ],
+      "match_status": "unique_curve_match"
+    },
+    {
+      "source_id": "725e2bd2bc9118bb8dfe2f05",
+      "raw_sha256": "725e2bd2bc9118bb8dfe2f0590217c5df145fd98bde0d2730167f6db319cc67c",
+      "reason": "ValueError: Native prescribed time grid is incomplete, nonfinite, or not increasing",
+      "mu": 0.4,
+      "reported_peak_indentation": 14.142135623730951,
+      "match_status": "native_grid_invalid_no_curve_match"
+    },
+    {
+      "source_id": "9d2f408b34243307702c11a6",
+      "raw_sha256": "9d2f408b34243307702c11a646e855340c724172e06bbd053291dcbc3aea1a53",
+      "reason": "ValueError: No sufficiently resolved observed unloading interval",
+      "mu": 0.5481403938880496,
+      "reported_peak_indentation": 34.40682069942546,
+      "matching_legacy_rows_zero_based": [
+        5474
+      ],
+      "match_status": "unique_curve_match"
+    },
+    {
+      "source_id": "341f3c19620e7060e597284a",
+      "raw_sha256": "341f3c19620e7060e597284ad8531695e5075cb43fed9317ad3101fa821462f7",
+      "reason": "ValueError: No sufficiently resolved observed unloading interval",
+      "mu": 0.5481403938880496,
+      "reported_peak_indentation": 70.07259183680438,
+      "matching_legacy_rows_zero_based": [
+        5714
+      ],
+      "match_status": "unique_curve_match"
+    }
+  ]
+}

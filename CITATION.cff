@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Cite the final paper and the relevant data/model deposit when their persistent identifiers are available.
+type: software
+title: DL4Adhesion study code and evidence for main_v3_R1
+authors:
+  - family-names: Maghami
+    given-names: Ali
+abstract: Research code and evidence map for time-resolved adhesive-force prediction in viscoelastic Hertzian contact; release under preparation.

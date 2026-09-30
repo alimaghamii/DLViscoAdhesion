@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "source_repository": "Seq2Seq4Adhesion (local checkout; absolute path omitted)",
+  "matching_artifact_sha256": {
+    "SavedModels/LSTM_unsteady_model0_tabor_concat.h5": "c26dd7df1ec7cc82abddefd91ec6a169c5bde65064be3431f6aa72ce2075408c",
+    "scaler_Xseq.pkl": "86bed15da855edc27e5434c3145fd9ed583bbfec1537b72cc21be62d24c702bb",
+    "scaler_Xtab.pkl": "7a60518388d1d603fddfe3a0b6a2cfeaedc943c28f14cdf4f1ff47746478462c",
+    "scaler_y.pkl": "f46c464dfd2d350b6ea4827fd9b5ef6808c8c8c8e8a9ffb290246a2b96863be2",
+    "MATLAB/Seq2Seq/slice_1.csv": "924a594f8167ff933b42a1a5c566904e6a9900fadc84a18946be1566b2780c3b",
+    "MATLAB/Seq2Seq/slice_2.csv": "3ef6da0bc5ada42f92a8067b21ca6b0b5779ebe7178e914f568208d64572e233",
+    "MATLAB/Seq2Seq/slice_3.csv": "e13fc3e66d650747ac8436b00a40b78bd9cff629549e4da1ab5a213b628cd804",
+    "MATLAB/Seq2Seq/slice_4.csv": "a915dd12133a921a206ed000346ae5bf7ccb1cf9ddaf0684bb5a102060506594"
+  },
+  "source_record_sha256": {
+    "main_comparison_Tier1_D.py": "3fd2925e86a7dcc2a83df88597028956d1eabbb852ae05210b4b4efe75d30cfd",
+    "pareto.py": "58e5d8787a9dd73e779eb887b88e21dc462cce9fe833b8c7b1b47c5d8aed6859",
+    "Figures/model_evaluation_results_Tier1D.csv": "ff77fa8f7f29c1f4751d246e7668219a9c3d78d9f318f777f310e7a836c772df",
+    "Figures/training_history_model0_concat.json": "a7ad958d6abf6a7453afb5a666ce8c6c5636a1ff3cb9fe2a58bc53cee12d43dc"
+  },
+  "model_inputs": {
+    "tabor_in": [
+      null,
+      1
+    ],
+    "seq_in": [
+      null,
+      120,
+      4
+    ]
+  },
+  "archived_result_rows": 18,
+  "minimum_mse_model": {
+    "model_number": "0",
+    "fusion": "concat",
+    "mse": "0.0005009624584699",
+    "mae": "0.0092109417075066"
+  },
+  "target_scaler_variance": 1.3445354321532696,
+  "history_epochs": 365,
+  "minimum_validation_loss_scaled": 0.0003725909919012338,
+  "second_subset_mse_scaled": 0.0003725913877548908,
+  "first_subset_mse_scaled": 0.00038117581336781454,
+  "minimum_validation_loss_matches_second_subset": true,
+  "limitation": "The exact command/environment that wrote the checkpoint is not archived; the checkpoint, scaler, history, and result row are mutually consistent with second-subset validation."
+}

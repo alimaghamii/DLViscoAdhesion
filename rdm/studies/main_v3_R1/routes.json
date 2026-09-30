@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "input_groups": {
+    "legacy_slices": [
+      "data/processed/seq2seq/slice_1.csv",
+      "data/processed/seq2seq/slice_2.csv",
+      "data/processed/seq2seq/slice_3.csv",
+      "data/processed/seq2seq/slice_4.csv",
+      "data/processed/seq2seq/simulationtime_vector.h5"
+    ],
+    "reference_model": [
+      "results/models/main_model/LSTM_unsteady_model0_tabor_concat.h5",
+      "results/models/main_model/scaler_Xseq.pkl",
+      "results/models/main_model/scaler_Xtab.pkl",
+      "results/models/main_model/scaler_y.pkl"
+    ],
+    "legacy_training": [
+      "results/training/training_history_model0_concat.json",
+      "results/training/training_history_model1_concat.json",
+      "results/training/training_history_model2_concat.json",
+      "results/training/training_history_model3_concat.json",
+      "results/training/training_history_model4_concat.json",
+      "results/training/training_history_model5_concat.json"
+    ],
+    "revision_population": [
+      "results/revision/R1/data/dataset.json",
+      "results/revision/R1/data/excluded.json",
+      "results/revision/R1/data/split_manifest.json",
+      "results/revision/R1/data/fms.npz",
+      "results/revision/R1/data/splits.npz",
+      "results/revision/R1/campaign.json"
+    ],
+    "fraction_metrics": [
+      "results/metrics/m1_concat_data_fraction_test_error.json",
+      "results/metrics/m1_concat_data_fraction_fold_runs.json",
+      "results/fractions/m1_concat/split_manifest.json"
+    ],
+    "external_pb_reference": [
+      "code/Seq2Seq4Adhesion/data/ijss_fig6_training.csv",
+      "code/Seq2Seq4Adhesion/data/ijss_pb_analytical.csv",
+      "references/jmps_zenodo_13358696/data_Sphere_Viscoelastic_BroadBand.mat"
+    ],
+    "h12_evaluation": [
+      "results/metrics/figure_H12_reference_metrics.tsv",
+      "results/metrics/figure_H12_reference_metrics.evaluation.json",
+      "figures/generated/figure_H12b.quartiles.tsv"
+    ],
+    "historical_audit": [
+      "results/revision/R1/legacy_audit.json",
+      "results/metrics/table2_consistent_appendix_metrics.csv",
+      "results/training/training_history_model0_concat.json"
+    ],
+    "xgboost_grid16_evidence": [
+      "rdm/studies/main_v3_R1/evidence/xgboost_grid16/selection.json",
+      "rdm/studies/main_v3_R1/evidence/xgboost_grid16/grid_results.json",
+      "rdm/studies/main_v3_R1/evidence/xgboost_grid16/selected_config.json",
+      "rdm/studies/main_v3_R1/evidence/xgboost_grid16/test_metrics.csv",
+      "rdm/studies/main_v3_R1/evidence/xgboost_grid16/test_predictions.npz"
+    ]
+  },
+  "figure_routes": [
+    {"glob": "figures/static/graphical_abstract.pdf", "kind": "manual", "editable_sources": ["figures/static/graphical_abstract.pptx", "figures/static/graphical_abstract.svg"], "producers": [], "input_groups": [], "route_status": "editable_source_identified"},
+    {"glob": "figures/static/load_and_unloading_4panels.eps", "kind": "manual", "editable_sources": ["figures/static/load_and_unloading_4panels.svg", "figures/static/load_and_unloading_4panels.emf"], "producers": [], "input_groups": [], "route_status": "editable_source_identified"},
+    {"glob": "figures/static/NN_best_model_enhanced21.svg", "kind": "manual_or_code", "editable_sources": ["figures/static/NN_best_model_enhanced21.svg"], "producers": ["code/Seq2Seq4Adhesion/generate_nn_best_model_figure.py"], "input_groups": [], "route_status": "producer_to_export_unverified"},
+    {"glob": "figures/static/models_enhanced2.eps", "kind": "manual", "editable_sources": ["figures/static/models_enhanced2.svg"], "producers": [], "input_groups": [], "route_status": "editable_source_identified"},
+    {"glob": "figures/generated/data_mapping.svg", "kind": "manual", "editable_sources": ["figures/generated/data_mapping.odp"], "producers": [], "input_groups": [], "route_status": "editable_source_identified"},
+    {"glob": "figures/generated/figure_2?.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"], "input_groups": ["legacy_slices"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_5a.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_tier1d_learning_curve_panels.py"], "input_groups": ["legacy_training"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_5b.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/pareto.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_5c.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/DLvsPB.py", "code/Seq2Seq4Adhesion/reformat_figure_5c_from_svg.py"], "input_groups": ["external_pb_reference", "reference_model"], "route_status": "multiple_candidate_producers"},
+    {"glob": "figures/generated/figure_5d.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_data_fraction_test_error.py"], "input_groups": ["fraction_metrics"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/canonical_behaviors_Tier1_D_best_v2_?.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_7*.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/mse_vs_mae_pareto_Tier1D_ed.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_tier1d_learning_and_pareto.py", "code/Seq2Seq4Adhesion/pareto.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "multiple_candidate_producers"},
+    {"glob": "figures/generated/figure_E10?.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_tier1d_learning_curve_panels.py"], "input_groups": ["legacy_training"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_H11.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_physics_vs_data_driven_comparison.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_5_m1_fraction_learning_curves.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_m1_fraction_learning_curves.py"], "input_groups": ["fraction_metrics"], "route_status": "candidate_route_needs_run_evidence"},
+    {"glob": "figures/generated/figure_G2_*.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_accuracy_amortization.py"], "input_groups": ["fraction_metrics", "revision_population"], "route_status": "existing_provenance_needs_validation"},
+    {"glob": "figures/generated/figure_G2_amortization.caption.tex", "kind": "generated_caption", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_accuracy_amortization.py"], "input_groups": ["fraction_metrics", "revision_population"], "route_status": "existing_provenance_needs_validation"},
+    {"glob": "figures/generated/figure_H12?.svg", "kind": "generated", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_fms_and_unloading_errors.py"], "input_groups": ["legacy_slices", "reference_model", "h12_evaluation"], "route_status": "existing_provenance_needs_validation"},
+    {"glob": "figures/generated/figure_H12.caption.tex", "kind": "generated_caption", "editable_sources": [], "producers": ["code/Seq2Seq4Adhesion/plot_fms_and_unloading_errors.py"], "input_groups": ["legacy_slices", "reference_model", "h12_evaluation"], "route_status": "existing_provenance_needs_validation"}
+  ],
+  "table_routes": {
+    "tab:fig9_protocol_parameters": {"producers": ["code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py", "code/Seq2Seq4Adhesion/compute_table1_timings.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "candidate_route_needs_run_evidence"},
+    "tab:quartile_metrics": {"producers": ["code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py", "code/Seq2Seq4Adhesion/table2_check.py"], "input_groups": ["legacy_slices", "reference_model"], "route_status": "multiple_candidate_producers"},
+    "tab:fig2_protocol_parameters": {"producers": ["code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"], "input_groups": ["legacy_slices"], "route_status": "candidate_route_needs_run_evidence"},
+    "tab:fig5c_protocol_parameters": {"producers": ["code/Seq2Seq4Adhesion/DLvsPB.py", "code/Seq2Seq4Adhesion/plot_pb_surrogate_gamma_eff.py"], "input_groups": ["external_pb_reference", "reference_model"], "route_status": "multiple_candidate_producers"},
+    "tab:r1_seed_variation": {"producers": ["code/Seq2Seq4Adhesion/train_appendix_additional.py", "code/Seq2Seq4Adhesion/revision_report.py"], "input_groups": ["revision_population"], "route_status": "candidate_route_needs_run_evidence"},
+    "tab:r1_xgboost": {"producers": ["code/historical_xgb_grid16/run_xgb_grid16.py"], "input_groups": ["revision_population", "xgboost_grid16_evidence"], "route_status": "archived_grid16_evidence_identified"},
+    "tab:r1_band_partitions": {"producers": ["code/Seq2Seq4Adhesion/revision_data.py", "code/Seq2Seq4Adhesion/revision_report.py"], "input_groups": ["revision_population"], "route_status": "candidate_route_needs_run_evidence"},
+    "tab:r1_holdouts": {"producers": ["code/Seq2Seq4Adhesion/run_revision.py", "code/Seq2Seq4Adhesion/revision_report.py"], "input_groups": ["revision_population"], "route_status": "candidate_route_needs_run_evidence"},
+    "tab:r1_native_resolution": {"producers": ["code/Seq2Seq4Adhesion/run_revision.py", "code/Seq2Seq4Adhesion/revision_report.py"], "input_groups": ["revision_population"], "route_status": "candidate_route_needs_run_evidence"}
+  }
+}

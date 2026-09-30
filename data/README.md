@@ -1,0 +1,1 @@
+Download and extract the linked Zenodo data/model package into this repository root. Legacy and native trajectories are separately labeled there. Raw MAT files and MATLAB source are not part of this release.

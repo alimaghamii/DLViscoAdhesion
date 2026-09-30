@@ -1,0 +1,896 @@
+[
+  {
+    "label": "fig:load_and_unloading",
+    "line": 122,
+    "assets": [
+      {
+        "path": "figures/static/load_and_unloading_4panels.eps",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 562076,
+        "sha256": "46cac8049a4ea62ee25fd44858986d24e28be19de6b43fb055ceeac26cbff878",
+        "command": "includegraphics",
+        "line": 125,
+        "kind": "manual",
+        "editable_sources": [
+          "figures/static/load_and_unloading_4panels.svg",
+          "figures/static/load_and_unloading_4panels.emf"
+        ],
+        "producers": [],
+        "input_groups": [],
+        "route_status": "editable_source_identified",
+        "editable_source_records": [
+          {
+            "path": "figures/static/load_and_unloading_4panels.svg",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 692704,
+            "sha256": "feaeee1ac30166e7f4bc4a3be485f5557ed5f9d24086a0ed992bcc103f2b6887"
+          },
+          {
+            "path": "figures/static/load_and_unloading_4panels.emf",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 7086476,
+            "sha256": "74f2187bb5ded9841c3acc452a7d30a7753298c374d152295e46621a956e1de4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "fig:force_vs_time_unsteady",
+    "line": 193,
+    "assets": [
+      {
+        "path": "figures/generated/figure_2a.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 16538,
+        "sha256": "f4c14ad758cffb25857b25ef2d93d5895e875dc0fa644644382f4635c8d809dc",
+        "command": "includesvg",
+        "line": 196,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2b.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 16891,
+        "sha256": "8ad312dd3f583c58ed9723f283304abdab68f014470d378da7149ac0f69c205b",
+        "command": "includesvg",
+        "line": 197,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2c.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 14128,
+        "sha256": "c922b4caa76c5f1510590e1e42db520a3a19baf4b36f9f9e840d9fa7b4d648ce",
+        "command": "includesvg",
+        "line": 198,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2d.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 18058,
+        "sha256": "b393f1a6cbb3492d34bc2b8ba78544107d5088a5a1176043be1b3de97279c485",
+        "command": "includesvg",
+        "line": 199,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2e.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 14890,
+        "sha256": "d709c36f0af0e32306f31da905fbbcf994b894761c8a624341b0e6ff16d03bc3",
+        "command": "includesvg",
+        "line": 200,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2f.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 17664,
+        "sha256": "a88d78657a04f803758a70b8b523e6c8b61b4f5c9af9bfa48fe41d646e67a245",
+        "command": "includesvg",
+        "line": 201,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2g.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 42134,
+        "sha256": "f80ce47585a7632be1a64c58917d7dc1f4e33b2dddeea6b2e749edd0e63a6aef",
+        "command": "includesvg",
+        "line": 202,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2h.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 59325,
+        "sha256": "f3b2c3e2bc2be482b6422a8cc17b2a37c8e1bb61af56c68d363f157a9c48c875",
+        "command": "includesvg",
+        "line": 203,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_2i.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 46861,
+        "sha256": "13178edb4d994d4ff9cff3d77b98dcbeecc0c0d63ebdb44f9bee1f4ee24042d4",
+        "command": "includesvg",
+        "line": 204,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+        ],
+        "input_groups": [
+          "legacy_slices"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:input_output",
+    "line": 228,
+    "assets": [
+      {
+        "path": "figures/generated/data_mapping.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 107544,
+        "sha256": "b31905ed550ab0bdeb0f250f9a6f0a51afbe22af9b583331a10350246c649f79",
+        "command": "includesvg",
+        "line": 230,
+        "kind": "manual",
+        "editable_sources": [
+          "figures/generated/data_mapping.odp"
+        ],
+        "producers": [],
+        "input_groups": [],
+        "route_status": "editable_source_identified",
+        "editable_source_records": [
+          {
+            "path": "figures/generated/data_mapping.odp",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 275036,
+            "sha256": "85d9bcb6463d8120b6db7c51844bed0f458137eeaa538405c72a09dd4af6f9c2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "fig:sequence_layers",
+    "line": 277,
+    "assets": [
+      {
+        "path": "figures/static/NN_best_model_enhanced21.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 4927024,
+        "sha256": "2e393607a3c4aafb4a9603d7843196b84b349447ed36afc257fc41ef02548ac7",
+        "command": "includesvg",
+        "line": 279,
+        "kind": "manual_or_code",
+        "editable_sources": [
+          "figures/static/NN_best_model_enhanced21.svg"
+        ],
+        "producers": [
+          "code/Seq2Seq4Adhesion/generate_nn_best_model_figure.py"
+        ],
+        "input_groups": [],
+        "route_status": "producer_to_export_unverified",
+        "editable_source_records": [
+          {
+            "path": "figures/static/NN_best_model_enhanced21.svg",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 4927024,
+            "sha256": "2e393607a3c4aafb4a9603d7843196b84b349447ed36afc257fc41ef02548ac7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "fig:tier1d_pareto",
+    "line": 302,
+    "assets": [
+      {
+        "path": "figures/generated/figure_5a.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 64563,
+        "sha256": "a7f2829182768353ca383c8934b73197c21ea8ce5713d6967798aca8de61b123",
+        "command": "includesvg",
+        "line": 306,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_tier1d_learning_curve_panels.py"
+        ],
+        "input_groups": [
+          "legacy_training"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_5b.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 71863,
+        "sha256": "d095ca912b865f7bcafd5b76be1b17738bd351370931916bde1707abdfda2e04",
+        "command": "includesvg",
+        "line": 308,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/pareto.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_5c.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 56671,
+        "sha256": "31435997dec735719e338d976f60ec0d9afe7c790752007a5a16c4c38bd0166c",
+        "command": "includesvg",
+        "line": 311,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/DLvsPB.py",
+          "code/Seq2Seq4Adhesion/reformat_figure_5c_from_svg.py"
+        ],
+        "input_groups": [
+          "external_pb_reference",
+          "reference_model"
+        ],
+        "route_status": "multiple_candidate_producers",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_5d.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 47276,
+        "sha256": "49f7c869cf42d6d8c1a9065fd0ef75fbf87c1d9e506c1f33892283682841a3ff",
+        "command": "includesvg",
+        "line": 314,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_data_fraction_test_error.py"
+        ],
+        "input_groups": [
+          "fraction_metrics"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:canonical_behaviors",
+    "line": 344,
+    "assets": [
+      {
+        "path": "figures/generated/canonical_behaviors_Tier1_D_best_v2_a.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 72990,
+        "sha256": "e66ecd564057aafcd66733e03caf738a69c00c76b55d55d3013d263c7a981414",
+        "command": "includesvg",
+        "line": 347,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/canonical_behaviors_Tier1_D_best_v2_b.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 73485,
+        "sha256": "89234f016664d989c0cb7a5141509c191167194b86451582d73cf6ce689a7403",
+        "command": "includesvg",
+        "line": 350,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/canonical_behaviors_Tier1_D_best_v2_c.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 73780,
+        "sha256": "c24b1b8c66d047e5776d18b36bf50389998c72c230c52e9cade88b385eba236e",
+        "command": "includesvg",
+        "line": 353,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/canonical_behaviors_Tier1_D_best_v2_d.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 72804,
+        "sha256": "935f1ceadcf45410b47de94b30fec6691f4213456f528f31cbaeeb287c458d0b",
+        "command": "includesvg",
+        "line": 356,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:error_distribution",
+    "line": 439,
+    "assets": [
+      {
+        "path": "figures/generated/figure_7a_x_log_logbins_relative_frequency.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 77034,
+        "sha256": "0b9dd3b6913551478e7a898e2fab2f0459f03bc8de171aecc2e346322b531eb6",
+        "command": "includesvg",
+        "line": 444,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_7b_x_log_logbins_relative_frequency.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 64766,
+        "sha256": "c159ece8f50dd05f8d5fe7f90bbef5d043efe4e838806ee1177ba9065eeefbc6",
+        "command": "includesvg",
+        "line": 446,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_7c_xy_log.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 99318,
+        "sha256": "59e89651c5db424247f6c74b35c3200492ff4595ba45146175990b6aee4e8346",
+        "command": "includesvg",
+        "line": 448,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_7d_x_log_y_nmae_xmin_1e-2.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 86865,
+        "sha256": "3fcb4d5e520c67520ea91260b8e007b93e6721fae1848b12533ca95519c0ab74",
+        "command": "includesvg",
+        "line": 450,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:modelarch",
+    "line": 659,
+    "assets": [
+      {
+        "path": "figures/static/models_enhanced2.eps",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 9368871,
+        "sha256": "97bffcdf5ac727940b709a51131844690a625129d380828ad9a5ae3dc2467eed",
+        "command": "includegraphics",
+        "line": 662,
+        "kind": "manual",
+        "editable_sources": [
+          "figures/static/models_enhanced2.svg"
+        ],
+        "producers": [],
+        "input_groups": [],
+        "route_status": "editable_source_identified",
+        "editable_source_records": [
+          {
+            "path": "figures/static/models_enhanced2.svg",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 7280178,
+            "sha256": "b8642fb74ef9a4e8a1784b6e42df221162c9019cbaf4231994e6dc0059d2ea42"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "label": "fig:tabor_conditioning_mse_mae",
+    "line": 677,
+    "assets": [
+      {
+        "path": "figures/generated/mse_vs_mae_pareto_Tier1D_ed.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 69802,
+        "sha256": "932dba901de76a816ae0a4756d733ebe6f50ae947971298f06da2dcc55b73ee0",
+        "command": "includesvg",
+        "line": 680,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_tier1d_learning_and_pareto.py",
+          "code/Seq2Seq4Adhesion/pareto.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "multiple_candidate_producers",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:tier1d_learning_curves_appendix",
+    "line": 775,
+    "assets": [
+      {
+        "path": "figures/generated/figure_E10a.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 64600,
+        "sha256": "55bbe01e2e8badadf3f0e4857deedc94f90d11644475022f87a6730f25509b20",
+        "command": "includesvg",
+        "line": 778,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_tier1d_learning_curve_panels.py"
+        ],
+        "input_groups": [
+          "legacy_training"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_E10b.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 59167,
+        "sha256": "ca82611ea915cda395f9dfcde37f7356e256ec762042794964da8fddc1f97945",
+        "command": "includesvg",
+        "line": 780,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_tier1d_learning_curve_panels.py"
+        ],
+        "input_groups": [
+          "legacy_training"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:physics_informed_vs_data_driven_AD",
+    "line": 931,
+    "assets": [
+      {
+        "path": "figures/generated/figure_H11.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 58891,
+        "sha256": "14ef55f0d276ce98e3a15e4966c46431de3d07ffc7f8e9920ad8709e63da105c",
+        "command": "includesvg",
+        "line": 934,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_physics_vs_data_driven_comparison.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      },
+      {
+        "path": "figures/generated/figure_5_m1_fraction_learning_curves.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 98950,
+        "sha256": "c65ae829cd3741b39630f3c4923248f63d6c9d36bac1c533b16f32496f1d3fab",
+        "command": "includesvg",
+        "line": 937,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_m1_fraction_learning_curves.py"
+        ],
+        "input_groups": [
+          "fraction_metrics"
+        ],
+        "route_status": "candidate_route_needs_run_evidence",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:accuracy_amortization",
+    "line": 960,
+    "assets": [
+      {
+        "path": "figures/generated/figure_G2_cost_queries.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 57270,
+        "sha256": "71665a102cf7e0dc0c5f6e450f2bd570639a74c3577a07ba852149f782356522",
+        "command": "includesvg",
+        "line": 963,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_accuracy_amortization.py"
+        ],
+        "input_groups": [
+          "fraction_metrics",
+          "revision_population"
+        ],
+        "route_status": "existing_provenance_needs_validation",
+        "editable_source_records": [],
+        "provenance_sidecar": {
+          "path": "figures/generated/figure_G2_cost_queries.provenance.json",
+          "present": true,
+          "git_tracked": true,
+          "bytes": 12530,
+          "sha256": "990a38353dab7b6db289f11f3a84eb30b93ac6afcef4c2d7572888923505f2e8",
+          "integrity": "output_hash_matches",
+          "producer_hash_matches_current": true
+        }
+      },
+      {
+        "path": "figures/generated/figure_G2_accuracy_break_even.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 72135,
+        "sha256": "8c4964a5ea6875508f68fb8feb0d3af8332d73d26689e8a2f0a9b1ff676fa686",
+        "command": "includesvg",
+        "line": 965,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_accuracy_amortization.py"
+        ],
+        "input_groups": [
+          "fraction_metrics",
+          "revision_population"
+        ],
+        "route_status": "existing_provenance_needs_validation",
+        "editable_source_records": [],
+        "provenance_sidecar": {
+          "path": "figures/generated/figure_G2_accuracy_break_even.provenance.json",
+          "present": true,
+          "git_tracked": true,
+          "bytes": 12919,
+          "sha256": "a7a8ade33cf27d51776ed9051875301ee1fec22f081874288b881e421005cdbc",
+          "integrity": "output_hash_matches",
+          "producer_hash_matches_current": true
+        }
+      },
+      {
+        "path": "figures/generated/figure_G2_amortization.caption.tex",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 1456,
+        "sha256": "1f645f9facdacb48a6cd32b86291af5b2df880eba82bfc9e285c13320f8da458",
+        "command": "input",
+        "line": 966,
+        "kind": "generated_caption",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_accuracy_amortization.py"
+        ],
+        "input_groups": [
+          "fraction_metrics",
+          "revision_population"
+        ],
+        "route_status": "existing_provenance_needs_validation",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": "fig:fms_resolution_transfer",
+    "line": 1019,
+    "assets": [
+      {
+        "path": "figures/generated/figure_H12a.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 75299,
+        "sha256": "1187db345a98035e85897969033fb07b4bb630703e8a2d26056bf9e9388b29fe",
+        "command": "includesvg",
+        "line": 1022,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_fms_and_unloading_errors.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model",
+          "h12_evaluation"
+        ],
+        "route_status": "existing_provenance_needs_validation",
+        "editable_source_records": [],
+        "provenance_sidecar": {
+          "path": "figures/generated/figure_H12a.provenance.json",
+          "present": true,
+          "git_tracked": true,
+          "bytes": 2036,
+          "sha256": "dd4c0a3c8b42de9776a47a5a808715b99d9020d43c0db5b2a13f7e8cc0c9454b",
+          "integrity": "output_hash_matches",
+          "producer_hash_matches_current": true
+        }
+      },
+      {
+        "path": "figures/generated/figure_H12b.svg",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 150679,
+        "sha256": "a85a1921501c79e766ede30d01dd1533beedbd12b78a44243e0ff970e5bcafbb",
+        "command": "includesvg",
+        "line": 1024,
+        "kind": "generated",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_fms_and_unloading_errors.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model",
+          "h12_evaluation"
+        ],
+        "route_status": "existing_provenance_needs_validation",
+        "editable_source_records": [],
+        "provenance_sidecar": {
+          "path": "figures/generated/figure_H12b.provenance.json",
+          "present": true,
+          "git_tracked": true,
+          "bytes": 4293,
+          "sha256": "30d72fa47a2c2e157334ef471f5b59fd29f034374109d7dbcfb46a64016b432d",
+          "integrity": "output_hash_matches",
+          "producer_hash_matches_current": true
+        }
+      },
+      {
+        "path": "figures/generated/figure_H12.caption.tex",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 1278,
+        "sha256": "a98bc6f1e17abbeb82584703264927a2eadd44e6ab4a35a046b01e1a66356dd3",
+        "command": "input",
+        "line": 1025,
+        "kind": "generated_caption",
+        "editable_sources": [],
+        "producers": [
+          "code/Seq2Seq4Adhesion/plot_fms_and_unloading_errors.py"
+        ],
+        "input_groups": [
+          "legacy_slices",
+          "reference_model",
+          "h12_evaluation"
+        ],
+        "route_status": "existing_provenance_needs_validation",
+        "editable_source_records": []
+      }
+    ]
+  },
+  {
+    "label": null,
+    "line": 88,
+    "assets": [
+      {
+        "path": "figures/static/graphical_abstract.pdf",
+        "present": true,
+        "git_tracked": true,
+        "bytes": 225480,
+        "sha256": "73ce900cffaab9045665348794fc2a019f848c8b5f93458a83e29d0be4c5e871",
+        "command": "includegraphics",
+        "line": 88,
+        "kind": "manual",
+        "editable_sources": [
+          "figures/static/graphical_abstract.pptx",
+          "figures/static/graphical_abstract.svg"
+        ],
+        "producers": [],
+        "input_groups": [],
+        "route_status": "editable_source_identified",
+        "editable_source_records": [
+          {
+            "path": "figures/static/graphical_abstract.pptx",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 271248,
+            "sha256": "ce1c2c0bf27d081bb14e737558d17f5d62c13e9b28564f9cb9633796a69ce7f8"
+          },
+          {
+            "path": "figures/static/graphical_abstract.svg",
+            "present": true,
+            "git_tracked": true,
+            "bytes": 138640,
+            "sha256": "3d6e4a35751e0cee7318420fe1e836000a5296f9b17dfe95a03022e2a83ef9be"
+          }
+        ]
+      }
+    ]
+  }
+]

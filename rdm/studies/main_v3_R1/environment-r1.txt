@@ -1,0 +1,18 @@
+# Recorded local R1 campaign environment, not a complete dependency lock.
+# Source: results/revision/R1/campaign.json plus local environment inspection.
+Python==3.12.14
+numpy==2.0.2
+scipy==1.18.0
+pandas==3.0.3
+matplotlib==3.11.0
+tensorflow==2.18.0
+scikit-learn==1.6.1
+xgboost==3.0.5
+h5py==3.16.0
+joblib==1.5.3
+seaborn==0.13.2
+# Legacy pareto.py imports ssp; PB scripts import mpmath. Neither is present
+# in the checked local environment and their exact historic versions are unknown.
+# The older main-model scaler pickles report scikit-learn 1.5.1 when loaded
+# under this local scikit-learn 1.6.1 environment. The original legacy training
+# environment is separate from the R1 campaign snapshot and is not locked here.

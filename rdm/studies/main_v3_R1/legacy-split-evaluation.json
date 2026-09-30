@@ -1,0 +1,29 @@
+{
+  "scope": "Saved legacy H5 reference bundle on two historical 10% CSV subsets; no retraining",
+  "numeric_csv_rows_after_skip_and_filter": 12446,
+  "training_rows": 9956,
+  "label_relation": "training_script.validation equals pareto_script.test; training_script.test equals pareto_script.validation",
+  "branches": {
+    "training_script_test_first": {
+      "cases": 1245,
+      "signed_log_mse_over_all_points": 0.0005125043869528686,
+      "signed_log_mse_population_std_over_trajectories": 0.0010243446837115947,
+      "signed_log_mae_over_all_points": 0.009341917167623457
+    },
+    "pareto_script_test_second": {
+      "cases": 1245,
+      "signed_log_mse_over_all_points": 0.0005009623225516086,
+      "signed_log_mse_population_std_over_trajectories": 0.0010773389780727376,
+      "signed_log_mae_over_all_points": 0.009210941765754859
+    }
+  },
+  "paper_reference_values": {
+    "signed_log_mse": 0.0005,
+    "signed_log_mae": 0.0092
+  },
+  "branch_matching_paper_display_rounding": [
+    "pareto_script_test_second"
+  ],
+  "model_sha256": "c26dd7df1ec7cc82abddefd91ec6a169c5bde65064be3431f6aa72ce2075408c",
+  "status": "branch_scores_recomputed_but_historical_publication_provenance_unresolved"
+}

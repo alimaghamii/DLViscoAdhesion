@@ -1,0 +1,130 @@
+[
+  {
+    "label": "tab:fig9_protocol_parameters",
+    "line": 364,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "2414e70c08835992755d0e40f664c65075c9f76800a6a068a93b5365b33c3f70",
+    "producers": [
+      "code/Seq2Seq4Adhesion/plot_canonical_behaviors_v2.py",
+      "code/Seq2Seq4Adhesion/compute_table1_timings.py"
+    ],
+    "input_groups": [
+      "legacy_slices",
+      "reference_model"
+    ],
+    "route_status": "candidate_route_needs_run_evidence"
+  },
+  {
+    "label": "tab:quartile_metrics",
+    "line": 403,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "98d77f90c8d070e5fb6a9b8d48ad0710f6cc79a530041d541c998de3e259e5a6",
+    "producers": [
+      "code/Seq2Seq4Adhesion/plot_error_distribution_and_quartiles.py",
+      "code/Seq2Seq4Adhesion/table2_check.py"
+    ],
+    "input_groups": [
+      "legacy_slices",
+      "reference_model"
+    ],
+    "route_status": "multiple_candidate_producers"
+  },
+  {
+    "label": "tab:fig2_protocol_parameters",
+    "line": 519,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "06fc5c457aba72d88bd94351896cd637c44a5e9b8bd1d9c915122ee99a4f7297",
+    "producers": [
+      "code/Seq2Seq4Adhesion/plot_unsteady_force_and_io.py"
+    ],
+    "input_groups": [
+      "legacy_slices"
+    ],
+    "route_status": "candidate_route_needs_run_evidence"
+  },
+  {
+    "label": "tab:fig5c_protocol_parameters",
+    "line": 555,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "1a42ed73a6d057f16808c2b8135bbfd5c85a285b1d9eb4bc78bf598bbf76843e",
+    "producers": [
+      "code/Seq2Seq4Adhesion/DLvsPB.py",
+      "code/Seq2Seq4Adhesion/plot_pb_surrogate_gamma_eff.py"
+    ],
+    "input_groups": [
+      "external_pb_reference",
+      "reference_model"
+    ],
+    "route_status": "multiple_candidate_producers"
+  },
+  {
+    "label": "tab:r1_seed_variation",
+    "line": 799,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "e4e8e17f00d0b5051947f67df23303ce1dce91be6dd0fe67bb4814bf85988f36",
+    "producers": [
+      "code/Seq2Seq4Adhesion/train_appendix_additional.py",
+      "code/Seq2Seq4Adhesion/revision_report.py"
+    ],
+    "input_groups": [
+      "revision_population"
+    ],
+    "route_status": "candidate_route_needs_run_evidence"
+  },
+  {
+    "label": "tab:r1_xgboost",
+    "line": 819,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "b35655b11bd4e7681d236167c1bb25ad42e598be3b61b74eff9dd99ce9acf2cb",
+    "producers": [
+      "code/historical_xgb_grid16/run_xgb_grid16.py"
+    ],
+    "input_groups": [
+      "revision_population",
+      "xgboost_grid16_evidence"
+    ],
+    "route_status": "archived_grid16_evidence_identified"
+  },
+  {
+    "label": "tab:r1_band_partitions",
+    "line": 975,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "30f1affa3e3d7a040b066f8d5064c847f72faf5c7dffb449c8e4dcb47f758b9c",
+    "producers": [
+      "code/Seq2Seq4Adhesion/revision_data.py",
+      "code/Seq2Seq4Adhesion/revision_report.py"
+    ],
+    "input_groups": [
+      "revision_population"
+    ],
+    "route_status": "candidate_route_needs_run_evidence"
+  },
+  {
+    "label": "tab:r1_holdouts",
+    "line": 998,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "f067ef1ba30960181a732dcc0e4b8d7299498525dc2cb42035c3b6950477cfe8",
+    "producers": [
+      "code/Seq2Seq4Adhesion/run_revision.py",
+      "code/Seq2Seq4Adhesion/revision_report.py"
+    ],
+    "input_groups": [
+      "revision_population"
+    ],
+    "route_status": "candidate_route_needs_run_evidence"
+  },
+  {
+    "label": "tab:r1_native_resolution",
+    "line": 1035,
+    "source": "fixed_manuscript_inline_table",
+    "content_sha256": "77c51387a92f19f4782809854ef15bee0740537e51521940cc25fb3bef64b05c",
+    "producers": [
+      "code/Seq2Seq4Adhesion/run_revision.py",
+      "code/Seq2Seq4Adhesion/revision_report.py"
+    ],
+    "input_groups": [
+      "revision_population"
+    ],
+    "route_status": "candidate_route_needs_run_evidence"
+  }
+]

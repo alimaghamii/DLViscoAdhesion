@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+v/
+.venv/
+MATLAB/
+UsefulFunctions/
+*.m
+*.mlx
+*.asv
+*.mat
+data/processed/
+data/raw/
+results/models/
+results/revision/
+SavedModels/
+scaler_*.pkl
+*.zip

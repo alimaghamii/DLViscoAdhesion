@@ -1,0 +1,91 @@
+{
+  "scope": "Saved XGBoost grid16 and continued M1, R1 random split; no retraining",
+  "dataset_id": "048d71a656047086adaa78ce30b01934be65ac7fa28485240b4cd6c8a306e503",
+  "eligible_records": 12446,
+  "random_split_counts": {
+    "test": 1245,
+    "train": 9956,
+    "val": 1245
+  },
+  "xgboost_grid_size": 16,
+  "xgboost_selected_index": 9,
+  "xgboost_selected_config": {
+    "learning_rate": 0.3,
+    "max_depth": 6,
+    "min_child_weight": 10,
+    "n_estimators": 300
+  },
+  "xgboost_validation_mse": 0.004219591301428323,
+  "xgboost": {
+    "test_source_ids_match_frozen_split": true,
+    "prediction_rows_match_metric_rows": true,
+    "per_case_fms_mse_recomputed": true,
+    "fms_mse_max_abs_difference": 4.163336342344337e-17,
+    "summary": {
+      "fms_symlog_mse": {
+        "count": 1245,
+        "mean": 0.004675968512811778,
+        "population_std": 0.013917743693685852
+      },
+      "po_pct": {
+        "count": 1245,
+        "mean": 13.955073228636092,
+        "population_std": 22.092119749237717
+      },
+      "hysteresis_pct": {
+        "count": 935,
+        "mean": 3.1258196986028834,
+        "population_std": 7.854048421277362
+      },
+      "po_time_pct": {
+        "count": 1245,
+        "mean": 2.836992284090934,
+        "population_std": 4.298413992550302
+      }
+    },
+    "evidence_sha256": {
+      "test_predictions.npz": "fe5f0c125e0e9a13d8bbc55a540017a473e8775e07018288c986e30110a50422",
+      "test_metrics.csv": "b8021e97d11eae256f2c0cd79fec097e514a6f4ad5caf4037e095cfdd7b35f1c"
+    }
+  },
+  "m1_continued": {
+    "test_source_ids_match_frozen_split": true,
+    "prediction_rows_match_metric_rows": true,
+    "per_case_fms_mse_recomputed": true,
+    "fms_mse_max_abs_difference": 5.204170427930421e-18,
+    "summary": {
+      "fms_symlog_mse": {
+        "count": 1245,
+        "mean": 0.0005403379663636032,
+        "population_std": 0.0010222014247348794
+      },
+      "po_pct": {
+        "count": 1245,
+        "mean": 5.757080553969405,
+        "population_std": 8.228043941356912
+      },
+      "hysteresis_pct": {
+        "count": 935,
+        "mean": 2.665130736759019,
+        "population_std": 6.513510177096519
+      },
+      "po_time_pct": {
+        "count": 1245,
+        "mean": 1.2136199699690355,
+        "population_std": 1.4370145880740077
+      }
+    },
+    "evidence_sha256": {
+      "test_predictions.npz": "0d0eeaa24f97101b92e7b9c7a4cb3e4952f735f3847e69feeebb42c0664d99f0",
+      "test_metrics.csv": "f32516db45184d4577a96ef308dc65e6509b840874114e5e3f1ebba588fb605c"
+    }
+  },
+  "paper_xgboost_table_rounding_matches": true,
+  "paper_m1_force_mse_rounding_matches": true,
+  "m1_completion_manifest_hashes_match": true,
+  "limits": [
+    "Other manuscript figures and legacy model metrics have not been independently reproduced.",
+    "The original MAT-to-legacy-CSV row crosswalk and historical validation/test label issue remain unresolved.",
+    "The selected XGBoost weights are copied to a local Git-ignored model folder; their release and the fitted scaler bundle remain pending."
+  ]
+}

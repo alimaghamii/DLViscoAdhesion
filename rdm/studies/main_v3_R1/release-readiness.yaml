@@ -1,0 +1,40 @@
+schema_version: 1
+study: main_v3_R1
+manuscript: main_v3_R1.tex
+manuscript_fixed: true
+candidate_status: blocked
+release_id: null
+checks:
+  file_integrity: pending
+  all_paper_figures_and_tables_mapped: pending
+  xgboost_table_saved_prediction_check: pass
+  restored_legacy_archive_integrity: pass
+  native_cache_schema_and_masks: pass
+  numerical_population_reconciled: partial_with_explicit_exceptions
+  legacy_native_source_crosswalk: partial_12445_eligible_plus_3_excluded
+  legacy_split_ambiguity_resolved: blocked
+  older_model_validation_subset_identified: pass
+  metadata_and_data_dictionary: pending
+  raw_processed_release_traceability: pending
+  environment_and_versions: pending
+  model_card: pending
+  figure_source_and_rights: pending
+  ownership_licence_and_attribution: user_confirmed_pending_human_review
+  confidentiality_and_ip: pending
+  institutional_backup_evidence: pending
+  sample_restore_and_package_check: pending
+  selected_result_independently_reproduced: pending
+  repository_capacity_checked: pending
+  eu_visibility_metadata_present: pending
+  fellow_review: pending
+  supervisor_review: pending
+  partner_review: pending
+  final_human_approval: pending
+blockers:
+  - The project owner confirmed public redistribution of the selected legacy CSVs, native derived trajectories, and trained weights, with CC BY 4.0 for data and models and MIT for project-owned Python. Final collaborator and institutional reviews remain pending; raw MAT files are excluded.
+  - The manuscript's 12450 count matches the legacy numeric CSV rows. A source-ID crosswalk maps 12445 rows to native eligible records and 3 more to excluded MAT sources. Two legacy rows remain without verified MAT source identity and one eligible native record has no legacy row. Historical filtering yields 12446 legacy rows but only 12444 identities overlap the 12446 native eligible records. The two force products differ in 2802 shared partial-force cases.
+  - The older checkpoint, scalers, and slices match the original Seq2Seq4Adhesion files. Its saved 18-model row and minimum validation loss match the second 1,245-row subset, which Config D training uses as validation and Pareto labels test. The fixed manuscript describes these displayed MSE/MAE as held-out test values; release metadata must disclose this conflict. The exact training command is not archived.
+  - The fixed manuscript claims open code and data, but a study-specific approved Zenodo record, DOI, and release package are not yet recorded.
+notes:
+  - Mark a check pass only when its evidence has been inspected and recorded.
+  - No checksum, backup, independent reproduction, rights check, or human approval is inferred from the presence of a local file.

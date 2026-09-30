@@ -1,0 +1,17 @@
+file_or_group,variable,meaning,unit_or_scale,source,status
+data/processed/seq2seq/slice_1.csv,time,Time sequence per trajectory,dimensionless time,legacy CSV and manuscript,published_legacy_population
+data/processed/seq2seq/slice_2.csv,indentation,Prescribed indentation sequence per trajectory,dimensionless indentation,legacy CSV and manuscript,published_legacy_population
+data/processed/seq2seq/slice_3.csv,force,Tensile-positive force target sequence,dimensionless force,legacy CSV and revision_data.py,published_legacy_population_distinct_force_product
+data/processed/seq2seq/slice_4.csv,mu,Tabor parameter conditioning value,dimensionless,legacy CSV and manuscript,published_legacy_population
+data/processed/seq2seq/simulationtime_vector.h5,simulationtime,BEM runtime per trajectory,seconds,plot_unsteady_force_and_io.py,published_legacy_timing_alignment_not_fully_verified
+results/revision/R1/data/dataset.json,source_id,First 24 hexadecimal characters of source MAT SHA-256,identifier,revision_data.py,defined_12446_eligible_sources
+results/revision/R1/data/dataset.json,protocol_group,Physical-protocol grouping used to avoid split leakage,identifier,revision_data.py,defined
+results/revision/R1/data/dataset.json,band,Contiguous Tabor input band B1 through B4,category,revision_data.py,defined
+results/revision/R1/data/native/*.npz,t_x_w,Native time indentation and observed tensile-positive force arrays,dimensionless,revision_data.py,published_derived_cache_force_may_be_partial
+results/revision/R1/data/native/*.npz,intervals,Loading dwell and unloading native phase allocations,index counts,revision_data.py,defined
+results/revision/R1/data/native/*.npz,fms90_fms120_fms150,Fixed-measurement-step arrays with columns time indentation tensile-positive force and observed-force mask,dimensionless except binary mask,revision_data.py,published_derived_cache
+results/revision/R1/data/splits.npz,train_val_test,Indices of group-disjoint partitions,index,revision_data.py,defined
+excluded_raw_MAT/inputs.param.u,u,Dimensionless radial coordinate used by solver,dimensionless,solver source,not_in_public_package
+excluded_raw_MAT/viscoresults.ptilde,ptilde,Dimensionless local radial traction or pressure field,dimensionless,solver source,not_in_public_package
+excluded_raw_MAT/viscoresults.Hsol,Hsol,Solved radial separation or gap field,dimensionless,solver source,not_in_public_package
+excluded_raw_MAT/contact_radius,aMD,Peak-traction-location radius divided by pi^(1/3) with edge exclusions,dimensionless,solver helper,not_in_public_package

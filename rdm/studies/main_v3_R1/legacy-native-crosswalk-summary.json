@@ -1,0 +1,39 @@
+{
+  "scope": "Legacy 120-step CSV to eligible native R1 FMS120; trajectory matching, no row-order assumption",
+  "matching_tolerance_abs": 1e-07,
+  "legacy_rows": 12450,
+  "native_eligible_records": 12446,
+  "unique_matched_rows": 12445,
+  "unmatched_legacy_rows_zero_based": [
+    1211,
+    3766,
+    3961,
+    5474,
+    5714
+  ],
+  "unmatched_native_source_ids": [
+    "78edd94f16ed62bc8f1afca3"
+  ],
+  "ambiguous_native": [],
+  "legacy_rows_excluded_by_original_outlier_rule_zero_based": [
+    1211,
+    3961,
+    5714
+  ],
+  "historical_skip_first_then_filter_rows": 12446,
+  "historical_retained_matching_native_eligible": 12444,
+  "historical_retained_not_in_native_eligible_zero_based": [
+    3766,
+    5474
+  ],
+  "native_eligible_not_in_historical_retained_source_ids": [
+    "be894566d96841cdbe46ede8",
+    "78edd94f16ed62bc8f1afca3"
+  ],
+  "historical_first_row_skip_source_id": "be894566d96841cdbe46ede8",
+  "largest_observed_force_abs_difference": 1.377791093951764,
+  "force_agrees_within_tolerance": 9643,
+  "force_differs_on_observed_nodes": 2802,
+  "complete_force_rows_with_difference": 0,
+  "status": "partial_mapping"
+}
