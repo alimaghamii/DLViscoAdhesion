@@ -1,8 +1,23 @@
 cff-version: 1.2.0
-message: Cite the final paper and the relevant data/model deposit when their persistent identifiers are available.
+message: "If you use this research code, please cite the paper. If you use the released data or model weights, also cite the Zenodo record."
 type: software
-title: DL4Adhesion study code and evidence for main_v3_R1
+title: "DLViscoAdhesion: research code for time-resolved viscoelastic adhesive contact"
 authors:
   - family-names: Maghami
     given-names: Ali
-abstract: Research code and evidence map for time-resolved adhesive-force prediction in viscoelastic Hertzian contact; release under preparation.
+repository-code: "https://github.com/alimaghamii/DLViscoAdhesion"
+abstract: "Python research code and provenance records accompanying the time-resolved adhesive-force prediction study. Data and trained models are deposited separately at DOI 10.5281/zenodo.23086527."
+preferred-citation:
+  type: article
+  title: "Deep learning-based prediction of time-resolved adhesive forces in viscoelastic Hertzian contacts"
+  authors:
+    - family-names: Maghami
+      given-names: Ali
+    - family-names: Stender
+      given-names: Merten
+    - family-names: Ciavarella
+      given-names: Michele
+    - family-names: Papangelo
+      given-names: Antonio
+  doi: "10.48550/arXiv.2607.19060"
+  url: "https://arxiv.org/abs/2607.19060"

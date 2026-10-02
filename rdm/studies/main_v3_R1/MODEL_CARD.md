@@ -1,8 +1,8 @@
-# M1-concat reference model: draft card
+# M1-concat reference model card
 
-**Status:** identification only; release and reuse approval pending.
+**Status:** archived checkpoint identified, published with the Zenodo data/model record, and checked by saved-model inference.
 
-The protected bundle is `results/models/main_model/LSTM_unsteady_model0_tabor_concat.h5` with `scaler_Xseq.pkl`, `scaler_Xtab.pkl`, and `scaler_y.pkl`. The fixed manuscript describes a scalar-conditioned stateful LSTM mapping a prescribed 120-point loading, dwell, and unloading history and Tabor parameter to a tensile-positive force trajectory. The manuscript's stated domain includes loading/unloading rates 0.1–1,000, dwell time 0.001–3, indentation depth 0–100, and Tabor parameter 0.2–3.2, in its dimensionless definitions. These are manuscript claims, not independently validated limits of the saved bundle.
+The published reference bundle is `results/models/main_model/LSTM_unsteady_model0_tabor_concat.h5` with `scaler_Xseq.pkl`, `scaler_Xtab.pkl`, and `scaler_y.pkl`. The fixed manuscript describes a scalar-conditioned stateful LSTM mapping a prescribed 120-point loading, dwell, and unloading history and Tabor parameter to a tensile-positive force trajectory. The manuscript's stated domain includes loading/unloading rates 0.1–1,000, dwell time 0.001–3, indentation depth 0–100, and Tabor parameter 0.2–3.2, in its dimensionless definitions. These are manuscript claims, not independently validated limits of the saved bundle.
 
 The later continued M1-concat seed-1337 run in `results/revision/R1_continue600/jobs/M1-concat_N120_random_full_s1337/` has a distinct `best.keras` checkpoint and `scalers.joblib`. Its saved test predictions and FMS force MSE were verified on the frozen R1 split for the paper's matched XGBoost comparison. Do not use the older `.h5` reference bundle to claim that later result.
 
@@ -14,6 +14,6 @@ The later continued M1-concat seed-1337 run in `results/revision/R1_continue600/
 | Known limitations | Extrapolation beyond training ranges, fast unloading and near-instability cases, incomplete native force tails, and FMS interpolation require review. |
 | Intended use | Research comparison and surrogate evaluation for the stated simulation regime; no experimental validation is established by this repository inventory. |
 | Dependencies | TensorFlow/Keras, NumPy, scikit-learn, joblib; checked environment in `environment-r1.txt` is for the R1 campaign and may differ from original checkpoint training. |
-| Rights and release | The project owner confirmed redistribution rights for the selected trained weights and chose CC BY 4.0 for the data/model package on 2026-10-01. Final DMP human review and Zenodo approval remain pending. External dependencies retain their own licences. |
+| Rights and release | The project owner confirmed redistribution rights for the selected trained weights and chose CC BY 4.0 for the data/model package on 2026-10-01. The bundle is published in the Zenodo data/model record. External dependencies retain their own licences. |
 
-The release package records model/scaler hashes, available training histories, split evidence, and metric definitions. The exact legacy training command and original environment are not archived; document those limits rather than inferring them. A load/inference check from an isolated extraction and the required human reviews remain release-gate tasks.
+The published package records model/scaler hashes, available training histories, split evidence, and metric definitions. The exact legacy training command and original environment are not archived. The saved checkpoint was loaded and evaluated from an isolated extraction.

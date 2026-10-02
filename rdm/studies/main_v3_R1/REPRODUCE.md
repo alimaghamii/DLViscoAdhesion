@@ -1,51 +1,19 @@
-# Routes available from the paired release folders
+# Using the saved research artifacts
 
-Extract the Zenodo data/model folder over the clean Python code folder so that
-`data/`, `SavedModels/`, `results/`, and `rdm/` sit beside `code/`. First verify
-each original folder independently using `python code/rdm/verify_release_folder.py
-<folder>` before the overlay. Run later commands from a scratch copy: some audit
-scripts write JSON in `rdm/studies/main_v3_R1/`.
+Start with the [Zenodo data and model release](https://doi.org/10.5281/zenodo.23086527) and follow [`data/README.md`](../../../data/README.md) to verify and add its runtime payload to a scratch copy of this repository. Use Python 3.12 and [`requirements-r1.txt`](../../../requirements-r1.txt) for the recorded R1 dependencies. The archived 18-model training run has a separate historical environment.
 
-The code environment is specified in `requirements-r1.txt`; it records the R1
-Python dependencies rather than reproducing the historical 18-model training
-environment. Model loading additionally needs the archived TensorFlow/Keras
-dependencies. The three fitted scaler pickles are trusted project artifacts.
-
-## Low-cost checks
+From the scratch repository root, these commands inspect the published caches and saved checkpoints without retraining:
 
 ```powershell
 python code/Seq2Seq4Adhesion/check_main_model_bundle.py
 python code/rdm/inspect_native_cache.py
 python code/rdm/verify_xgb_model_bundle.py
 python code/rdm/verify_fixed_split.py
-```
-
-`verify_fixed_split.py` checks the archived XGBoost and continued M1 saved
-predictions against all 1,245 frozen native test source IDs and recomputes the
-per-case force metrics. `evaluate_legacy_split.py` loads the older M1 H5 and
-scalers and evaluates both historical 1,245-row subsets without retraining:
-
-```powershell
 python code/rdm/evaluate_legacy_split.py
 ```
 
-The second legacy subset matches the older displayed paper MSE/MAE. Config D
-training used it for validation and early stopping, while the Pareto script
-named it test. Keep that discrepancy visible; do not relabel the score.
+The XGBoost verification checks the selected 16-grid result and continued M1 predictions on the frozen 1,245-source-ID native test split. The legacy evaluation loads the older M1 `.h5` and its three scalers on both historical 1,245-row subsets. The displayed older M1 MSE/MAE match the subset used for validation and early stopping by the archived Config D training code; the archived Pareto script calls it test. The two names must remain distinguishable.
 
-The two trajectory populations have separate manifests. The verified row to
-source identity map and unresolved exceptions are in
-`rdm/studies/main_v3_R1/legacy-native-crosswalk.csv` and its summary. The
-legacy slices and native cache have different force values in 2,802 shared
-partial-force cases. Native NPZ files contain time, displacement, force, and
-interval/FMS arrays; spatial local traction and contact radius were not cached.
+The trajectory products have separate populations and force values. Their identity crosswalk and exceptions are in `legacy-native-crosswalk.csv` and `legacy-native-crosswalk-summary.json`. The native `.npz` files contain time, indentation, force, phase allocation, and FMS arrays. The MATLAB timing vector is a separate data product.
 
-`figure-register.json`, `table-register.json`, and `routes.json` document
-candidate routes for every fixed-paper display. Other figures and tables were
-not all regenerated for this deposit. The registers describe the private
-source checkout and some indexed images, reference inputs, and intermediate
-outputs are absent from the public package. The original 18-model training route
-is archived under `code/legacy18_source/`, with 18 weights, 18 training
-histories, scalers, and the historical result CSV supplied in the data folder.
-The original raw BEM MAT sources and MATLAB implementations are excluded,
-so raw simulation regeneration is outside the scope of this deposit.
+The [paper](https://arxiv.org/abs/2607.19060), release manuscript `main_R1.tex`, PDF, and figure exports are available with the Zenodo deposit. `figure-register.json`, `table-register.json`, and `routes.json` index paper outputs and candidate producer scripts. Full figure regeneration and retraining all 18 historical models were outside the packaging scope. The saved checkpoints, predictions, hashes, and documented checks support inspection of the deposited results; they do not assert that every manuscript figure has been independently regenerated.

@@ -1,36 +1,47 @@
-# DL4Adhesion: main_v3_R1 code release candidate
+# DLViscoAdhesion
 
-This is a clean-history candidate containing project-owned Python code and
-audited provenance records for the fixed `main_v3_R1` study. MATLAB source,
-`UsefulFunctions`, raw MAT files, third-party reference code, model binaries,
-and bulk trajectory data are deliberately absent. This folder is not yet a
-published GitHub repository or an approved release.
+**Research code and provenance for time-resolved viscoelastic adhesive contact.** Given a loading, dwell, and unloading displacement history and a Tabor parameter, the study predicts the corresponding adhesive-force trajectory with sequence-to-sequence models. A fixed-measurement-step (FMS) representation places trajectories with different physical time grids on a common sequence length.
 
-The linked Zenodo data/model candidate supplies the four legacy 120-step CSV
-slices, the distinct native R1 trajectories, 18 archived legacy model weights
-and scalers, the selected XGBoost baseline, and the continued M1 checkpoint.
-Extract its contents into this repository root to satisfy the relative data
-paths used by the Python workflows. Add the final Zenodo DOI here after review.
+[Read the paper on arXiv](https://arxiv.org/abs/2607.19060) · [Get the data and models on Zenodo](https://doi.org/10.5281/zenodo.23086527) · [MIT code licence](LICENSE)
 
-The 12,450 legacy CSV rows and 12,446 native eligible records are different
-populations. The historical filtered legacy and native sets share 12,444
-source identities. The displayed older M1-concat MSE/MAE come from the subset
-used for validation and early stopping by the archived Config D training
-split, although one Pareto script calls it test. The later XGBoost comparison
-uses a separate frozen native test split. See `rdm/studies/main_v3_R1/`.
+## What is published where
 
-`code/legacy18_source/` contains portable-path copies of the original
-Seq2Seq4Adhesion Python training and Pareto scripts. Their only change is
-`MATLAB/Seq2Seq/` to `data/processed/seq2seq/`; the original source hashes
-are recorded in `SOURCE_TO_RELEASE_SHA256.csv`. No 18-model retraining was
-performed for this candidate. Other figure routes are documented but have
-not all been independently regenerated. The figure/table registers describe
-the private source checkout; some indexed images, manual sources, third-party
-reference inputs, and intermediate result files are absent from this curated
-package. Do not claim full raw-to-paper reproduction from this release.
+| Resource | Contents |
+| --- | --- |
+| [Paper: Maghami et al., *Deep learning-based prediction of time-resolved adhesive forces in viscoelastic Hertzian contacts*](https://arxiv.org/abs/2607.19060) | Study, methods, figures, and reported results. |
+| [Zenodo record, DOI 10.5281/zenodo.23086527](https://doi.org/10.5281/zenodo.23086527) | Curated legacy and native trajectory data, saved model weights and scalers, the `main_R1.tex` release manuscript and compiled PDF, figure exports, and file hashes. |
+| This repository | Python preparation, training, inference, evaluation, and figure scripts, plus provenance records for the paper. Bulk data and model weights are distributed through Zenodo. |
 
-Project-owned Python code is MIT licensed. Data-derived evidence and the
-separate Zenodo data/model package use CC BY 4.0. External libraries retain
-their own licences. Funding: European Union Horizon Europe MSCA grant
-101285102 (REAL ADHERE). Views and opinions are those of the authors and do
-not necessarily reflect those of the EU or REA; neither is responsible.
+The `rdm/studies/main_v3_R1/` directory keeps the historical study identifier used by the audit. The manuscript file in the Zenodo archive is named `main_R1.tex`.
+
+## Repository guide
+
+| Path | Purpose |
+| --- | --- |
+| [`code/Seq2Seq4Adhesion/`](code/Seq2Seq4Adhesion/) | Sequence-model training, saved-model inference, metrics, and figure producers. |
+| [`code/historical_xgb_grid16/`](code/historical_xgb_grid16/) | Source snapshot for the paper's 16-configuration XGBoost comparison. |
+| [`code/legacy18_source/`](code/legacy18_source/) | Portable-path copies of the archived 18-model Python training and evaluation scripts. |
+| [`code/rdm/`](code/rdm/) | Read-only data, checkpoint, split, and package verification tools. |
+| [`rdm/studies/main_v3_R1/`](rdm/studies/main_v3_R1/) | Data dictionary, model card, figure/table registers, and scientific provenance notes. |
+| [`data/README.md`](data/README.md) | How to add the Zenodo payload to a scratch checkout without overwriting this repository's documentation. |
+
+## Start with the published artifacts
+
+1. Clone this repository and download the ZIP attached to the [Zenodo record](https://zenodo.org/records/23086527). Extract the ZIP to a **separate folder**.
+2. Check that folder against its manifest: `python code/rdm/verify_release_folder.py "C:\path\to\zenodo-extracted"`.
+3. Follow [`data/README.md`](data/README.md) to place the required data and weights in a scratch copy of the code checkout.
+4. Use Python 3.12 and install [`requirements-r1.txt`](requirements-r1.txt) for the recorded R1 environment. The archived 18-model training environment is a separate historical environment.
+
+The low-cost saved-artifact checks are listed in [`REPRODUCE.md`](rdm/studies/main_v3_R1/REPRODUCE.md). Training all 18 models or regenerating the original boundary-element simulations is a substantially larger task and is not required to inspect the published checkpoints.
+
+## Reading the results responsibly
+
+The paper's 12,450 trajectories correspond to the numeric rows of the legacy CSV product. The later native R1 cache contains 12,446 eligible records. Their source-identity crosswalk and differences are documented in [`QUALITY.md`](rdm/studies/main_v3_R1/QUALITY.md); the products should be kept distinct.
+
+The older M1-concat MSE/MAE displayed in the manuscript match a subset called *test* by the archived Pareto script but used as *validation* by the archived Config D training code. The separate XGBoost and continued-M1 comparison uses an explicitly frozen native test split. The evidence and limits of these statements are in [`MODEL_CARD.md`](rdm/studies/main_v3_R1/MODEL_CARD.md) and [`XGBOOST_PROVENANCE.md`](rdm/studies/main_v3_R1/XGBOOST_PROVENANCE.md).
+
+## Citation and licences
+
+Please cite the [paper](https://doi.org/10.48550/arXiv.2607.19060) and the [Zenodo data/model record](https://doi.org/10.5281/zenodo.23086527) when using both code and released artifacts. Citation metadata is in [`CITATION.cff`](CITATION.cff). Project-owned Python code is [MIT licensed](LICENSE); data and model weights in the linked archive are CC BY 4.0. Other included material retains the terms identified with its source.
+
+This work received funding from the European Union's Horizon Europe Marie Skłodowska-Curie Actions under grant agreement 101285102 (REAL ADHERE). The views and opinions expressed are those of the authors and do not necessarily reflect those of the European Union or the European Research Executive Agency.
